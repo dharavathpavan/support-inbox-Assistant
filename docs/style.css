@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{background:#f4f6fc;color:#162440;margin:0;font:16px/1.5 system-ui,sans-serif}
+main,header{width:min(960px,92%);margin:auto}
+header,header strong{display:flex;align-items:center;gap:12px}
+header{height:84px;color:#52627c}
+strong{font-size:22px;color:#122140;letter-spacing:-1px}
+b{background:#214fda;color:white;border-radius:10px;width:34px;text-align:center}
+header small{margin-left:auto;color:#146451;background:#dcf6ed;padding:5px 12px;border-radius:30px;font-weight:600}
+.hero{position:relative;isolation:isolate;background:linear-gradient(115deg,#132d78,#2655dc);color:white;border-radius:24px;padding:38px 5%}
+svg{position:absolute;width:32%;right:3%;top:50%;transform:translateY(-50%);z-index:-1}
+.label,.meta{font-size:12px;font-weight:700;letter-spacing:1.5px;color:#b8d3ff}
+h1{font-size:clamp(36px,5vw,52px);letter-spacing:-2px;margin:6px 0;line-height:1.2}
+.hero p{max-width:63%;color:#e2eaff;margin:12px 0 24px}
+button{border:none;background:white;color:#203c90;cursor:pointer;border-radius:10px;padding:12px 20px;font:600 15px system-ui}
+button:hover{box-shadow:0 0 0 3px #a2b9ff}
+button[aria-pressed=true]{background:#1d46c4;color:white}
+.notice,#status,.muted{color:#536480;font-size:14px}
+.notice{margin:18px 0 32px}
+#status{margin:20px 0 12px}
+article{padding:20px 24px;background:white;border:1px solid #dbe2ef;border-radius:15px;margin-bottom:12px}
+.meta{color:#576886;display:inline-block;font-family:monospace}
+article span,.priority{border-radius:8px;padding:4px 10px;font-size:13px;font-weight:600;float:right}
+.review{background:#fff1d6;color:#864707}
+.draft{background:#dff7ee;color:#106044}
+.priority{float:none;margin-left:10px;background:#ffe7ea;color:#a31830}
+h2{font-size:19px;margin:10px 0 3px}
+h2:first-letter,.priority{text-transform:capitalize}
+article p{margin:4px 0}
+@media(max-width:650px){svg,header span{display:none}.hero p{max-width:none}nav button{font-size:13px;padding:10px 7px;margin-bottom:5px}article{padding:16px}.meta{letter-spacing:0}header{height:68px}}

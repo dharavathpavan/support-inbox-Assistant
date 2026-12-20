@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Kelvin | Inbox review</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="sample.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><strong><b>K</b> Kelvin</strong><span>Home Appliances</span><small>Offline demo</small></header>
+<main>
+<section class="hero">
+<div class="label">CUSTOMER OPERATIONS</div>
+<h1>Inbox review</h1>
+<p>Run a sanitized inbox through the same rules as the command-line tool. Review suggested replies and see which messages need staff attention.</p>
+<button id="run">Run sample &nbsp; &rarr;</button>
+<svg viewBox="0 0 280 200" aria-hidden="true">
+<circle cx="140" cy="100" r="92" fill="#ffffff" opacity=".08"/>
+<g transform="rotate(-10 140 100)">
+<rect x="51" y="54" width="178" height="115" rx="12" fill="#9ebaff"/>
+<rect x="64" y="32" width="152" height="119" rx="9" fill="white"/>
+<path stroke="#a7bcf5" stroke-width="8" stroke-linecap="round" d="M86 55h52M86 75h105M86 95h83"/>
+<path fill="#7397ff" d="M51 66l89 57 89-57v91q0 12-12 12H63q-12 0-12-12Z"/>
+<path fill="#b6ceff" d="M53 164l87-56 87 56-10 5H63Z"/>
+</g><circle cx="211" cy="138" r="29" fill="#71ecc5"/><path d="M198 138l9 9 17-19" stroke="#103756" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>
+</section>
+<p class="notice">Read-only &middot; No emails sent or tickets changed. Visit times come from a saved snapshot.</p>
+<nav aria-label="Filter decisions" hidden>
+<button data-kind="ALL">All</button><button data-kind="DRAFT">Drafts</button><button data-kind="HUMAN_REVIEW">Human review</button>
+</nav>
+<div id="status" role="status">Run the sample to see decisions here.</div>
+<div id="rows"></div>
+</main>
+</body></html>
