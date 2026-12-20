@@ -1,0 +1,316 @@
+[
+  {
+    "email_id": "m01",
+    "intent": "service_status",
+    "ticket_id": "SR-40112",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": "The service export from 2026-12-11 07:00 IST shows a visit scheduled for 2026-12-11, 10:00-13:00 IST. It does not show live arrival information."
+  },
+  {
+    "email_id": "m02",
+    "intent": "refund",
+    "ticket_id": null,
+    "decision": "HUMAN_REVIEW",
+    "priority": "normal",
+    "reason": "The export contains no refund or payment history.",
+    "evidence": null,
+    "draft_reply": null
+  },
+  {
+    "email_id": "m03",
+    "intent": "repair_complaint",
+    "ticket_id": "SR-39877",
+    "decision": "HUMAN_REVIEW",
+    "priority": "high",
+    "reason": "Repeat repair or legal complaint requires escalation.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "closed",
+      "visit_date": "2026-12-04",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": null
+  },
+  {
+    "email_id": "m04",
+    "intent": "service_status",
+    "ticket_id": "SR-40130",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "unassigned"
+    },
+    "draft_reply": "2026-12-11 07:00 IST ke record mein technician assign nahi hua tha. Visit ka samay available nahi hai."
+  },
+  {
+    "email_id": "m05",
+    "intent": "service_status",
+    "ticket_id": "SR-40087",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "draft_reply": "The service export from 2026-12-11 07:00 IST shows a visit scheduled for 2026-12-12, 14:00-17:00 IST. It does not show live arrival information."
+  },
+  {
+    "email_id": "m06",
+    "intent": "supplier_invoice",
+    "ticket_id": null,
+    "decision": "HUMAN_REVIEW",
+    "priority": "normal",
+    "reason": "Route supplier payment requests to accounts.",
+    "evidence": null,
+    "draft_reply": null
+  },
+  {
+    "email_id": "m07",
+    "intent": "service_status",
+    "ticket_id": "SR-40112",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": "The service export from 2026-12-11 07:00 IST shows a visit scheduled for 2026-12-11, 10:00-13:00 IST. It does not show live arrival information."
+  },
+  {
+    "email_id": "m08",
+    "intent": "sensitive_documents",
+    "ticket_id": "SR-40141",
+    "decision": "HUMAN_REVIEW",
+    "priority": "high",
+    "reason": "Identity information requires secure manual handling.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "awaiting_documents"
+    },
+    "draft_reply": null
+  },
+  {
+    "email_id": "m09",
+    "intent": "service_status",
+    "ticket_id": "SR-40155",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-15",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": "The service export from 2026-12-11 07:00 IST shows a visit scheduled for 2026-12-15, 10:00-13:00 IST. It does not show live arrival information."
+  },
+  {
+    "email_id": "m10",
+    "intent": "service_status",
+    "ticket_id": "SR-40102",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "awaiting_part"
+    },
+    "draft_reply": "As of 2026-12-11 07:00 IST, your service request was awaiting a part. No visit date was listed."
+  },
+  {
+    "email_id": "m11",
+    "intent": "safety",
+    "ticket_id": null,
+    "decision": "HUMAN_REVIEW",
+    "priority": "urgent",
+    "reason": "Potential appliance hazard. Route to the safety team immediately.",
+    "evidence": null,
+    "draft_reply": null
+  },
+  {
+    "email_id": "m12",
+    "intent": "service_status",
+    "ticket_id": "SR-40099",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": "The service export from 2026-12-11 07:00 IST shows a visit scheduled for 2026-12-12, 10:00-13:00 IST. It does not show live arrival information."
+  },
+  {
+    "email_id": "m13",
+    "intent": "booking_change",
+    "ticket_id": "SR-40126",
+    "decision": "HUMAN_REVIEW",
+    "priority": "normal",
+    "reason": "An authorized agent must handle booking changes.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "draft_reply": null
+  },
+  {
+    "email_id": "m14",
+    "intent": "service_status",
+    "ticket_id": null,
+    "decision": "HUMAN_REVIEW",
+    "priority": "normal",
+    "reason": "Incomplete or invalid ticket ID. Request the full five-digit service reference.",
+    "evidence": null,
+    "draft_reply": null
+  },
+  {
+    "email_id": "m15",
+    "intent": "repeated_follow_up",
+    "ticket_id": "SR-40112",
+    "decision": "HUMAN_REVIEW",
+    "priority": "high",
+    "reason": "At least three messages reference this ticket. The export provides no live technician ETA. Ask dispatch to check.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": null
+  },
+  {
+    "email_id": "m16",
+    "intent": "sales",
+    "ticket_id": null,
+    "decision": "HUMAN_REVIEW",
+    "priority": "normal",
+    "reason": "Commercial outreach is outside service support.",
+    "evidence": null,
+    "draft_reply": null
+  },
+  {
+    "email_id": "m17",
+    "intent": "service_status",
+    "ticket_id": "SR-40144",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "draft_reply": "The service export from 2026-12-11 07:00 IST shows a visit scheduled for 2026-12-12, 14:00-17:00 IST. It does not show live arrival information."
+  },
+  {
+    "email_id": "m18",
+    "intent": "refund",
+    "ticket_id": null,
+    "decision": "HUMAN_REVIEW",
+    "priority": "normal",
+    "reason": "The export contains no refund or payment history.",
+    "evidence": null,
+    "draft_reply": null
+  },
+  {
+    "email_id": "m19",
+    "intent": "service_status",
+    "ticket_id": "SR-40118",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-13",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": "The service export from 2026-12-11 07:00 IST shows a visit scheduled for 2026-12-13, 10:00-13:00 IST. It does not show live arrival information."
+  },
+  {
+    "email_id": "m20",
+    "intent": "misconduct",
+    "ticket_id": "SR-40093",
+    "decision": "HUMAN_REVIEW",
+    "priority": "high",
+    "reason": "Investigate the technician complaint and payment allegation.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "closed",
+      "visit_date": "2026-12-10",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": null
+  },
+  {
+    "email_id": "m21",
+    "intent": "service_status",
+    "ticket_id": null,
+    "decision": "HUMAN_REVIEW",
+    "priority": "normal",
+    "reason": "No unique matching ticket in the export.",
+    "evidence": null,
+    "draft_reply": null
+  },
+  {
+    "email_id": "m22",
+    "intent": "service_status",
+    "ticket_id": "SR-40099",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "10:00-13:00"
+    },
+    "draft_reply": "The service export from 2026-12-11 07:00 IST shows a visit scheduled for 2026-12-12, 10:00-13:00 IST. It does not show live arrival information."
+  },
+  {
+    "email_id": "m23",
+    "intent": "installation",
+    "ticket_id": null,
+    "decision": "HUMAN_REVIEW",
+    "priority": "normal",
+    "reason": "No installation booking procedure is available.",
+    "evidence": null,
+    "draft_reply": null
+  },
+  {
+    "email_id": "m24",
+    "intent": "service_status",
+    "ticket_id": "SR-40133",
+    "decision": "DRAFT",
+    "priority": "normal",
+    "reason": "The export supports a dated status update only.",
+    "evidence": {
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "status": "scheduled",
+      "visit_date": "2026-12-14",
+      "slot": "14:00-17:00"
+    },
+    "draft_reply": "2026-12-11 07:00 IST ke record ke mutabik, visit 2026-12-14 ko 14:00-17:00 IST ke liye scheduled thi. Live arrival time available nahi hai."
+  }
+]
